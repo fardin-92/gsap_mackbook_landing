@@ -13,7 +13,14 @@ const Hero = () => {
             <img src={"title.png"} alt={"MackBook Title"} />
         </div>
 
-        <video ref={vidioref} src="/videos/hero.mp4" autoPlay muted playsInline></video>
+        <video
+            ref={vidioref}
+            src="/videos/hero.mp4"
+            autoPlay
+            muted
+            playsInline
+            loop
+        ></video>
         <button>Buy</button>
 
         <p>From $1399 or $134/month for 12 months</p>
